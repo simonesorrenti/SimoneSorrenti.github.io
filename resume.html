@@ -27,186 +27,151 @@
             </a>
         </section>
 
-        <!-- SUMMARY Section -->
+        <!-- SUMMARY -->
         <section class="bg-white rounded-lg shadow-md p-6 md:p-10 mb-8 resume-section">
-            <h2 class="text-3xl font-bold mb-6">SUMMARY</h2>
-            <p class="text-lg text-gray-700 leading-relaxed">
-                AI/R&D Engineer and MSc in Computer Science with extensive experience in robotics, computer vision, and deep learning across aerospace, satellite imaging, and industrial automation. I have delivered high-impact solutions, including few-shot classification pipelines achieving 99.9% accuracy and automated anomaly detection that reduced inspection times by 50%. Skilled in Python, C++, ROS2, PyTorch, TensorFlow, and FAISS, I excel at leading cross-functional technical projects and rapidly adapting to new technologies, translating complex challenges into scalable, efficient solutions.
-            </p>
+        <h2 class="text-3xl font-bold mb-6">SUMMARY</h2>
+        <p class="text-lg text-gray-700 leading-relaxed">
+        Machine Learning Engineer focused on Physical AI, robotics perception, and multimodal intelligent systems. Experience in designing and deploying production-grade real-time vision systems for aerospace, satellite, and industrial environments. Strong focus on geometric vision, ROS2-based robotics, edge AI optimization, and multimodal fusion of vision, OCR, audio, and embedding-based retrieval.
+        </p>
         </section>
 
-        <!-- SKILLS & QUALIFICATIONS Section -->
+        <!-- SKILLS -->
         <section class="bg-white rounded-lg shadow-md p-6 md:p-10 mb-8 resume-section">
-            <h2 class="text-3xl font-bold mb-6">SKILLS & QUALIFICATIONS</h2>
-            <ul class="text-lg text-gray-700 leading-relaxed list-disc list-inside space-y-2">
-                <li><strong>Programming Languages:</strong> Python, Java, C++, SQL, JavaScript, PHP, HTML, CSS</li>
-                <li><strong>Technologies & Tools:</strong> ROS2, Deep Learning, Computer Vision, CNN, LLM, Transformers, Git, Linux, Vector DBs</li>
-                <li><strong>Frameworks & Libraries:</strong> PyTorch, TensorFlow, OpenCV, HuggingFace, Pandas, NumPy, Matplotlib, NLTK, FAISS</li>
-                <li><strong>Machine Learning & AI:</strong> Object Detection, OCR, Few-Shot Classification, Weakly Supervised Segmentation, Anomaly Detection, Metric Learning, Audio Verification</li>
-                <li><strong>Software & Dev Skills:</strong> Backend/Frontend Development, Data Pipelines, API Development, CUDA Optimization</li>
-                <li><strong>Languages:</strong> Italian (Native), English (Intermediate)</li>
-            </ul>
+        <h2 class="text-3xl font-bold mb-6">SKILLS & QUALIFICATIONS</h2>
+
+        <ul class="text-lg text-gray-700 leading-relaxed list-disc list-inside space-y-2">
+
+        <li><strong>Machine Learning & AI:</strong> Deep Learning, Transformers, CNNs, Object Detection (YOLO, RT-DETR, DETR), Metric Learning, Contrastive Learning, Weak Supervision, Anomaly Detection, Geometric Vision</li>
+
+        <li><strong>Robotics & Physical AI:</strong> ROS2, Real-time Robotics Perception, 3D Pose Estimation, Visual Servoing, Geometric Reasoning</li>
+
+        <li><strong>Vision Systems:</strong> OCR (PaddleOCR, Florence-2), Multi-object Detection, Segmentation, Symbol Recognition, Color-aware Vision, Scene Understanding</li>
+
+        <li><strong>Systems & Engineering:</strong> Python, C++, CUDA, ONNX, GPU Optimization, Edge AI, Real-time Inference, Parallel Processing, Linux</li>
+
+        <li><strong>Data & Learning Systems:</strong> Dataset Design, Annotation Pipelines, Synthetic Data, FAISS Retrieval, Embedding-based Search, Similarity Learning</li>
+
+        <li><strong>Professional Skills:</strong> Technical Leadership, System Design, Research Supervision, Client Interaction, Technical Presentations</li>
+
+        </ul>
         </section>
 
-
-        <!-- PROFESSIONAL EXPERIENCE Section -->
+        <!-- EXPERIENCE -->
         <section class="bg-white rounded-lg shadow-md p-6 md:p-10 mb-8 resume-section">
-            <h2 class="text-3xl font-bold mb-6">PROFESSIONAL EXPERIENCE</h2>
-            <div class="space-y-6">
+        <h2 class="text-3xl font-bold mb-6">PROFESSIONAL EXPERIENCE</h2>
 
-                <!-- TXT E-Tech -->
-                <div>
-                    <h3 class="text-2xl font-semibold">R&D AI Engineer - Aerospace & Defence | TXT E-Tech</h3>
-                    <p class="text-gray-500 italic mb-2">Milan, Italy | Jun 2024 — Present</p>
-                    <ul class="text-lg text-gray-700 leading-relaxed list-disc list-inside space-y-2">
-                        <li><strong>Robotic Arm for Aircraft Cockpit Testing with Computer Vision and Aural Recognition:</strong>
-                            <ul class="list-disc list-inside ml-6 space-y-1">
-                                <li><strong>ROS2 Infrastructure:</strong> Developed C++/Python ROS2 frameworks for data exchange across robotic, visual, and audio modules.</li>
-                                <li><strong>Data Pipelines:</strong> Built data pipelines with data augmentation for model training and evaluation.</li>
-                                <li><strong>Object Detection & OCR:</strong> Applied RT-DETRv2 for cockpit component localization; integrated EasyOCR/Florence2 for text recognition, optimizing with CUDA.</li>
-                                <li><strong>Few-Shot Classification of Cockpit Panels:</strong> Developed a pipeline to classify localized avionics panels with only one reference image per class, achieving 99.9% accuracy while drastically reducing annotation effort.
-                                    <ul class="list-disc list-inside ml-6">
-                                        <li>Extracted embeddings with DINOv3 and stored reference vectors in a FAISS database.</li>
-                                        <li>Applied a KNN ranking strategy combining max similarity, trimmed mean, std, and normalized counts.</li>
-                                        <li>Enhanced reference robustness through data augmentation (rotation, perspective, brightness, contrast, scale) and fine-tuned embedding space with Proxy-Anchor metric learning.</li>
-                                    </ul>
-                                </li>
-                                <li><strong>Audio Verification:</strong> Created an audio matching system using MFCC, DTW, and cosine similarity.</li>
-                                <li><strong>Dataset Creation:</strong> Led dataset creation, reducing annotation and post-processing time.</li>
-                            </ul>
-                        </li>
-                        <li><strong>Panel Inspection Analysis for Identifying Defective Solar Cells in Satellites:</strong>
-                            <ul class="list-disc list-inside ml-6 space-y-1">
-                                <li><strong>Anomaly Detection:</strong> Trained autoencoders/classifiers on patch-based high-resolution solar images, achieving 95% recall and 75% precision.</li>
-                                <li><strong>Object Detection:</strong> Applied DETR for solar cell localization with optimized inference performance.</li>
-                                <li><strong>Inference Backend:</strong> Built a Python backend for batch processing, optimized pre/post-processing, and real-time anomaly reporting through controller integration.</li>
-                            </ul>
-                        </li>
-                    </ul>
-                </div>
+        <!-- TXT -->
+        <div class="space-y-6">
 
-                <!-- Polytechnic University of Milan -->
-                <div>
-                    <h3 class="text-2xl font-semibold">Student Researcher - European Project: Waste Detection from Satellite Images | Polytechnic University of Milan</h3>
-                    <p class="text-gray-500 italic mb-2">Milan, Italy | Feb 2023 — Apr 2024</p>
-                    <ul class="text-lg text-gray-700 leading-relaxed list-disc list-inside space-y-2">
-                        <li><strong>Model & Pipeline Development:</strong> Built CNN and Transformer models for waste localization, achieving 90% accuracy. Designed training pipelines with data augmentation, loss optimization, and hyperparameter tuning.</li>
-                        <li><strong>Weakly Supervised Segmentation:</strong> Applied landfill localization using weak supervision (Hierarchical Heatmap Generation, Multiple Instance Learning, Grad-CAM) without pixel-level annotations.</li>
-                    </ul>
-                </div>
+        <h3 class="text-2xl font-semibold">R&D AI Engineer – TXT E-Tech | Milan, Italy</h3>
+        <p class="text-gray-500 italic mb-4">2024 – Present</p>
 
-                <!-- Blue Reply -->
-                <div>
-                    <h3 class="text-2xl font-semibold">IT Consultant - Insurance & Banking | Blue Reply</h3>
-                    <p class="text-gray-500 italic mb-2">Milan, Italy | Jun 2019 — Aug 2020</p>
-                    <ul class="text-lg text-gray-700 leading-relaxed list-disc list-inside space-y-2">
-                        <li><strong>Backend & API Development:</strong> Developed backend algorithms and API microservices for customizable document templates, automating layout processing and optimizing system integration.</li>
-                        <li><strong>Frontend Development:</strong> Built dynamic interfaces to enhance user experience and performance.</li>
-                    </ul>
-                </div>
+        <ul class="text-lg text-gray-700 list-disc list-inside space-y-2">
 
-            </div>
+        <li><strong>ARTO – Robotic Cockpit Inspection System (ROS2):</strong>
+        Developed a multimodal ROS2 system for automated cockpit testing of aircraft and helicopters integrating perception, control understanding, and structured scene analysis.
+        </li>
+
+        <li><strong>Panel Localization & Identification:</strong>
+        YOLO-based detection and classification of avionics panels under occlusion, reflections, and variable illumination.
+        </li>
+
+        <li><strong>Component Detection & Keypoints:</strong>
+        Adapted HigherHRNet for knobs and switches detection enabling robotic interaction with cockpit controls.
+        </li>
+
+        <li><strong>Symbol Matcher:</strong>
+        Two-stage system combining YOLO region proposals + DINOv3 embeddings with FAISS retrieval and Proxy-Anchor fine-tuning.
+        </li>
+
+        <li><strong>OCR & Panel Understanding:</strong>
+        PaddleOCR + Florence-2 pipeline with structured post-processing for labels, values, and spatial reasoning in avionics displays.
+        </li>
+
+        <li><strong>Color Extraction System:</strong>
+        CNN regression in Lab space + dictionary-based similarity matching for robust text/background color identification.
+        </li>
+
+        <li><strong>Compass / Geometric Vision:</strong>
+        OCR-based orientation estimation using circle fitting and circular statistics for radar/compass alignment.
+        </li>
+
+        <li><strong>Aural / Audio Verification:</strong>
+        MFCC + DTW + cosine similarity system for audio consistency and matching in cockpit environments.
+        </li>
+
+        <li><strong>PINA – Satellite Solar Panel Inspection:</strong>
+        Patch-based autoencoders + classifiers for anomaly detection (95% recall, 75% precision) + DETR localization.
+        </li>
+
+        <li><strong>ESA Drone Inspection Project:</strong>
+        UAV-based bridge inspection system for structural anomaly detection (cracks, corrosion, humidity) with early-stage technical supervision.
+        </li>
+
+        <li><strong>Edge AI Optimization:</strong>
+        ONNX Runtime + CUDA + batching + parallel preprocessing to reduce inference latency to near real-time.
+        </li>
+
+        <li><strong>Leadership:</strong>
+        Supervised engineers/interns and collaborated with Politecnico di Milano on 3D vision and pose estimation research.
+        </li>
+
+        </ul>
+        </div>
+
+        <!-- POLIMI -->
+        <div class="mt-8">
+        <h3 class="text-2xl font-semibold">Student Researcher – Polytechnic University of Milan</h3>
+        <p class="text-gray-500 italic mb-2">2023 – 2024</p>
+        <ul class="text-lg text-gray-700 list-disc list-inside">
+        <li>Weakly supervised CNN/Transformer pipelines for illegal landfill detection using MIL and CAM-based methods on satellite imagery.</li>
+        </ul>
+        </div>
+
+        <!-- BLUE REPLY -->
+        <div class="mt-8">
+        <h3 class="text-2xl font-semibold">IT Consultant – Blue Reply</h3>
+        <p class="text-gray-500 italic mb-2">2019 – 2020</p>
+        <ul class="text-lg text-gray-700 list-disc list-inside">
+        <li>Backend microservices and document automation pipelines for insurance and banking systems.</li>
+        </ul>
+        </div>
+
+        <!-- ACCENTURE -->
+        <div class="mt-8">
+        <h3 class="text-2xl font-semibold">App Development Analyst – Accenture</h3>
+        <p class="text-gray-500 italic mb-2">2019</p>
+        <ul class="text-lg text-gray-700 list-disc list-inside">
+        <li>Java backend systems and enterprise web applications for insurance and banking clients.</li>
+        </ul>
+        </div>
+
         </section>
 
-        <!-- ACADEMIC BACKGROUND Section -->
-        <section class="bg-white rounded-lg shadow-md p-6 md:p-10 mb-8 resume-section">
-            <h2 class="text-3xl font-bold mb-6">ACADEMIC BACKGROUND</h2>
-            <div class="space-y-6">
-
-                <div>
-                    <h3 class="text-2xl font-semibold">MSc in Computer Science | Polytechnic University of Milan</h3>
-                    <p class="text-gray-500 italic mb-2">Sep 2020 — Apr 2024 | GPA: 3.74/4.0</p>
-                    <ul class="text-lg text-gray-700 leading-relaxed list-disc list-inside">
-                        <li>Thesis: Detection of Illegal Landfills using Deep Learning: A Weakly Supervised Approach (Perivallon: European Project)</li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h3 class="text-2xl font-semibold">BSc in Computer Engineering | University of Bari Aldo Moro</h3>
-                    <p class="text-gray-500 italic mb-2">Sep 2014 — Oct 2018 | GPA: 3.79/4.0</p>
-                    <ul class="text-lg text-gray-700 leading-relaxed list-disc list-inside">
-                        <li>Thesis: Solar Radiation Prediction through Machine Learning Algorithms</li>
-                    </ul>
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- CERTIFICATES Section -->
+        <!-- EDUCATION -->
         <section class="bg-white rounded-lg shadow-md p-6 md:p-10 resume-section">
-            <h2 class="text-3xl font-bold mb-6">CERTIFICATES</h2>
-            <div class="space-y-8">
+        <h2 class="text-3xl font-bold mb-6">EDUCATION</h2>
 
-                <div>
-                    <h3 class="text-2xl font-semibold">DO-178C (Software Considerations in Airborne Systems and Equipment Certification)</h3>
-                    <p class="text-gray-500 italic mb-2">TXT E-TECH | May 2025</p>
-                    <ul class="text-lg text-gray-700 leading-relaxed list-disc list-inside">
-                        <li>Skills: Embedded Software · DO-178C · Real-Time Systems · Static Analysis · Unit Testing · Traceability</li>
-                    </ul>
-                </div>
+        <div class="space-y-6">
 
-                <div>
-                    <h3 class="text-2xl font-semibold">Foundations of Data Science</h3>
-                    <p class="text-gray-500 italic mb-2">Coursera | October 2024</p>
-                    <ul class="text-lg text-gray-700 leading-relaxed list-disc list-inside">
-                        <li>Skills: Data Analytics · Continuous Learning · Data Privacy · Career Growth</li>
-                    </ul>
-                </div>
+        <div>
+        <h3 class="text-2xl font-semibold">MSc in Computer Science – Polytechnic University of Milan</h3>
+        <p class="text-gray-500 italic">2020 – 2024 | GPA: 28.05/30</p>
+        <p class="text-gray-700">Thesis: Weakly Supervised Detection of Illegal Landfills (Perivallon Project)</p>
+        </div>
 
-                <div>
-                    <h3 class="text-2xl font-semibold">PyTorch for Deep Learning Bootcamp</h3>
-                    <p class="text-gray-500 italic mb-2">Udemy | September 2024</p>
-                    <ul class="text-lg text-gray-700 leading-relaxed list-disc list-inside">
-                        <li>Skills: Vision Transformer · PyTorch · Python · Self-Attention & Multi-Head Attention · Data Augmentation · Model Training & Evaluation</li>
-                        <li>Project: <span class="italic">Brain Tumor Classification using Vision Transformers</span> — implemented a ViT model from scratch using Python and PyTorch for brain tumor detection.</li>
-                    </ul>
-                </div>
+        <div>
+        <h3 class="text-2xl font-semibold">BSc in Computer Engineering – University of Bari Aldo Moro</h3>
+        <p class="text-gray-500 italic">2014 – 2018 | GPA: 28.45/30</p>
+        <p class="text-gray-700">Thesis: Solar Radiation Prediction using Machine Learning</p>
+        </div>
 
-                <div>
-                    <h3 class="text-2xl font-semibold">TOEIC Listening and Reading – 780 Total Score</h3>
-                    <p class="text-gray-500 italic mb-2">EAS Milan | July 2019</p>
-                </div>
-
-                <div>
-                    <h3 class="text-2xl font-semibold">English Diploma – Level B2.1 (CEFR)</h3>
-                    <p class="text-gray-500 italic mb-2">University of Bari Aldo Moro | October 2015</p>
-                </div>
-
-                <div>
-                    <h3 class="text-2xl font-semibold">European Computer Driving Licence (ECDL)</h3>
-                    <p class="text-gray-500 italic mb-2">AICA – Italian Association for Informatics and Automatic Computing | July 2014</p>
-                    <ul class="text-lg text-gray-700 leading-relaxed list-disc list-inside">
-                        <li>Credential ID: IT1829623</li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h3 class="text-2xl font-semibold">CCNA Discovery: Networking for Home and Small Businesses</h3>
-                    <p class="text-gray-500 italic mb-2">Cisco | May 2014</p>
-                </div>
-
-                <div>
-                    <h3 class="text-2xl font-semibold">EIPASS Certificate</h3>
-                    <p class="text-gray-500 italic mb-2">EIPASS | June 2013</p>
-                    <ul class="text-lg text-gray-700 leading-relaxed list-disc list-inside">
-                        <li>Credential ID: EU041327</li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h3 class="text-2xl font-semibold">IT Essentials: PC Hardware and Software</h3>
-                    <p class="text-gray-500 italic mb-2">Cisco | June 2012</p>
-                </div>
-
-            </div>
+        </div>
         </section>
-
-
 
     </main>
-    
+
     <script src="assets/js/main.js"></script>
-    
+
 </body>
 </html>

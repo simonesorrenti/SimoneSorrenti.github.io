@@ -21,20 +21,28 @@
             <div class="md:w-1/3 flex justify-center md:justify-end mb-8 md:mb-0">
                 <img src="assets/img/perfil_github.webp" alt="Profile picture of Simone Sorrenti" class="rounded-full shadow-xl w-40 h-40 md:w-60 md:h-60 object-cover" loading="lazy">
             </div>
+
             <div class="md:w-2/3 text-center md:text-left">
                 <h1 class="text-4xl sm:text-5xl font-bold mb-4">About Me</h1>
-                    <p class="text-lg text-gray-700 leading-relaxed mb-6">
-                        I am a Software and AI Engineer passionate about building intelligent systems that merge computer vision, robotics, and language models 
-                        to solve real-world challenges. With a Master’s in Computer Science and hands-on experience in aerospace, defense, and industrial AI projects, 
-                        I focus on turning complex problems into practical, efficient, and innovative solutions. My background in full-stack development has strengthened 
-                        my ability to deliver robust and interdisciplinary solutions, bridging research and application.
-                    </p>
-                    <p class="text-lg text-gray-700 leading-relaxed mb-6">
-                        I thrive on tackling challenging projects that push the boundaries of AI and robotics, while continuously learning and experimenting with 
-                        new technologies. Outside of work, I enjoy hiking, exploring nature, reading, experimenting in the kitchen, and immersing myself in films 
-                        and gaming, activities that fuel my creativity and curiosity. I believe that combining technical expertise with curiosity, passion, and 
-                        teamwork is key to delivering impactful and meaningful results.
-                    </p>
+
+                <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                    I am an AI and Robotics Engineer specializing in Physical AI systems, computer vision, and multimodal perception. 
+                    My work focuses on building real-time intelligent systems that combine deep learning, geometric vision, and robotics 
+                    to solve complex industrial and aerospace problems.
+                </p>
+
+                <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                    I have developed production-grade perception pipelines for aerospace cockpits, satellite inspection, and UAV-based infrastructure analysis. 
+                    These systems integrate object detection (YOLO, RT-DETR), OCR (PaddleOCR, Florence-2), embedding-based retrieval (DINOv3 + FAISS), 
+                    keypoint detection (HigherHRNet adaptation), and geometric reasoning for structured scene understanding under real-time constraints.
+                </p>
+
+                <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                    My experience also includes designing symbolic recognition systems, color extraction pipelines in Lab space with metric learning, 
+                    compass orientation estimation using OCR + circle fitting, and audio verification systems based on MFCC, DTW, and similarity matching. 
+                    I enjoy transforming research ideas into scalable, optimized engineering systems deployed on ROS2 and edge GPU environments.
+                </p>
+
                 <a href="resume.html" class="btn-primary">
                     View Resume
                 </a>
@@ -44,50 +52,55 @@
         <!-- Technical Skills Section -->
         <section class="py-12 md:py-16">
             <h2 class="text-3xl font-bold text-center mb-10 text-gray-900">Technical Skills</h2>
+
             <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
-                
-                <div class="bg-white dark:bg-slate-800 p-6 rounded-lg shadow-md">
-                    <h3 class="text-xl font-semibold mb-4">Programming Languages</h3>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="badge">Python</span>
-                        <span class="badge">C++</span>
-                        <span class="badge">Java</span>
-                        <span class="badge">SQL</span>
-                        <span class="badge">JavaScript</span>
-                        <span class="badge">PHP</span>
-                        <span class="badge">HTML</span>
-                        <span class="badge">CSS</span>
-                    </div>
-                </div>
 
                 <div class="bg-white dark:bg-slate-800 p-6 rounded-lg shadow-md">
                     <h3 class="text-xl font-semibold mb-4">Machine Learning & AI</h3>
                     <div class="flex flex-wrap gap-2">
-                        <span class="badge">PyTorch</span>
-                        <span class="badge">TensorFlow</span>
-                        <span class="badge">OpenCV</span>
-                        <span class="badge">HuggingFace</span>
+                        <span class="badge">Deep Learning</span>
                         <span class="badge">Transformers</span>
                         <span class="badge">CNNs</span>
-                        <span class="badge">LLMs</span>
-                        <span class="badge">Pandas</span>
-                        <span class="badge">NumPy</span>
-                        <span class="badge">Matplotlib</span>
-                        <span class="badge">NLTK</span>
+                        <span class="badge">YOLO</span>
+                        <span class="badge">RT-DETR</span>
+                        <span class="badge">DINOv3</span>
+                        <span class="badge">Metric Learning</span>
+                        <span class="badge">Contrastive Learning</span>
+                        <span class="badge">FAISS</span>
+                        <span class="badge">Anomaly Detection</span>
+                        <span class="badge">Weak Supervision</span>
                     </div>
                 </div>
 
                 <div class="bg-white dark:bg-slate-800 p-6 rounded-lg shadow-md">
-                    <h3 class="text-xl font-semibold mb-4">Tools & Platforms</h3>
+                    <h3 class="text-xl font-semibold mb-4">Robotics & Perception</h3>
                     <div class="flex flex-wrap gap-2">
                         <span class="badge">ROS2</span>
-                        <span class="badge">Git & GitHub</span>
-                        <span class="badge">Linux</span>
-                        <span class="badge">FAISS</span>
-                        <span class="badge">CUDA</span>
-                        <span class="badge">Vector Databases</span>
+                        <span class="badge">3D Pose Estimation</span>
+                        <span class="badge">Keypoint Detection</span>
+                        <span class="badge">Geometric Vision</span>
+                        <span class="badge">OCR Systems</span>
+                        <span class="badge">Multimodal Perception</span>
+                        <span class="badge">Symbol Recognition</span>
+                        <span class="badge">Control Interfaces</span>
                     </div>
                 </div>
+
+                <div class="bg-white dark:bg-slate-800 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4">Systems & Engineering</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="badge">Python</span>
+                        <span class="badge">C++</span>
+                        <span class="badge">CUDA</span>
+                        <span class="badge">ONNX</span>
+                        <span class="badge">Linux</span>
+                        <span class="badge">GPU Optimization</span>
+                        <span class="badge">Edge AI</span>
+                        <span class="badge">Real-time Systems</span>
+                        <span class="badge">Parallel Processing</span>
+                    </div>
+                </div>
+
             </div>
         </section>
 
@@ -95,26 +108,31 @@
         <section class="py-12 md:py-16">
             <div class="max-w-4xl mx-auto px-4">
                 <h2 class="text-3xl font-bold text-center mb-10 text-gray-900">Competencies</h2>
+
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
-                    
+
                     <div class="p-6 bg-white dark:bg-slate-800 rounded-lg shadow-md">
-                        <h3 class="text-xl font-semibold mb-2 text-center">AI & Computer Vision</h3>
+                        <h3 class="text-xl font-semibold mb-2 text-center">Multimodal AI Systems</h3>
                         <p class="text-gray-600">
-                            Hands-on experience designing and deploying deep learning pipelines for object detection, OCR, few-shot classification, and anomaly detection in 
-                            high-resolution images and video for real-world aerospace and industrial applications.
+                            Experience designing end-to-end perception systems combining vision, language, and audio signals, including OCR pipelines, 
+                            embedding-based retrieval, and multimodal fusion for structured scene understanding.
                         </p>
                     </div>
 
                     <div class="p-6 bg-white dark:bg-slate-800 rounded-lg shadow-md">
-                        <h3 class="text-xl font-semibold mb-2 text-center">Robotics & Systems Integration</h3>
-                        <p class="text-gray-600">Experience developing ROS2-based frameworks, integrating visual, audio, and control modules, and building end-to-end 
-                            robotic solutions for aerospace and industrial applications.</p>
+                        <h3 class="text-xl font-semibold mb-2 text-center">Robotics & Geometric Vision</h3>
+                        <p class="text-gray-600">
+                            Development of ROS2-based robotic systems with geometric reasoning, keypoint detection, pose estimation, and control-level perception 
+                            for aerospace and industrial environments.
+                        </p>
                     </div>
 
                     <div class="p-6 bg-white dark:bg-slate-800 rounded-lg shadow-md">
-                        <h3 class="text-xl font-semibold mb-2 text-center">Software Engineering & Deployment</h3>
-                        <p class="text-gray-600">Skilled in building robust software architectures, APIs, and backend systems, combining programming expertise with 
-                            practical engineering to deliver production-ready AI solutions.</p>
+                        <h3 class="text-xl font-semibold mb-2 text-center">AI Engineering & Deployment</h3>
+                        <p class="text-gray-600">
+                            Building production-ready AI systems with GPU optimization, ONNX deployment, edge inference optimization, and scalable ML pipelines 
+                            for real-time industrial applications.
+                        </p>
                     </div>
 
                 </div>
@@ -124,6 +142,6 @@
     </main>
 
     <script src="assets/js/main.js"></script>
-    
+
 </body>
 </html>
