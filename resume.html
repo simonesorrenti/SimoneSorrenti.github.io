@@ -1,177 +1,100 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume - Simone Sorrenti</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/main.css">
-</head>
-
-<body class="antialiased">
-
-    <main class="container mx-auto p-4 md:p-8">
-
-        <section class="py-12 md:py-16 text-center">
-            <h1 class="text-4xl sm:text-5xl font-bold mb-4">Resume</h1>
-            <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">
-                Explore my professional and academic journey below, or download the complete file.
-            </p>
-            <a href="assets/docs/SimoneSorrenti_EN_Resume.pdf" download class="btn-primary inline-flex items-center space-x-2">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
-                <span>Download Resume</span>
-            </a>
-        </section>
-
-        <!-- SUMMARY -->
-        <section class="bg-white rounded-lg shadow-md p-6 md:p-10 mb-8 resume-section">
-        <h2 class="text-3xl font-bold mb-6">SUMMARY</h2>
-        <p class="text-lg text-gray-700 leading-relaxed">
-        Machine Learning Engineer focused on Physical AI, robotics perception, and multimodal intelligent systems. Experience in designing and deploying production-grade real-time vision systems for aerospace, satellite, and industrial environments. Strong focus on geometric vision, ROS2-based robotics, edge AI optimization, and multimodal fusion of vision, OCR, audio, and embedding-based retrieval.
-        </p>
-        </section>
-
-        <!-- SKILLS -->
-        <section class="bg-white rounded-lg shadow-md p-6 md:p-10 mb-8 resume-section">
-        <h2 class="text-3xl font-bold mb-6">SKILLS & QUALIFICATIONS</h2>
-
-        <ul class="text-lg text-gray-700 leading-relaxed list-disc list-inside space-y-2">
-
-        <li><strong>Machine Learning & AI:</strong> Deep Learning, Transformers, CNNs, Object Detection (YOLO, RT-DETR, DETR), Metric Learning, Contrastive Learning, Weak Supervision, Anomaly Detection, Geometric Vision</li>
-
-        <li><strong>Robotics & Physical AI:</strong> ROS2, Real-time Robotics Perception, 3D Pose Estimation, Visual Servoing, Geometric Reasoning</li>
-
-        <li><strong>Vision Systems:</strong> OCR (PaddleOCR, Florence-2), Multi-object Detection, Segmentation, Symbol Recognition, Color-aware Vision, Scene Understanding</li>
-
-        <li><strong>Systems & Engineering:</strong> Python, C++, CUDA, ONNX, GPU Optimization, Edge AI, Real-time Inference, Parallel Processing, Linux</li>
-
-        <li><strong>Data & Learning Systems:</strong> Dataset Design, Annotation Pipelines, Synthetic Data, FAISS Retrieval, Embedding-based Search, Similarity Learning</li>
-
-        <li><strong>Professional Skills:</strong> Technical Leadership, System Design, Research Supervision, Client Interaction, Technical Presentations</li>
-
-        </ul>
-        </section>
-
-        <!-- EXPERIENCE -->
-        <section class="bg-white rounded-lg shadow-md p-6 md:p-10 mb-8 resume-section">
-        <h2 class="text-3xl font-bold mb-6">PROFESSIONAL EXPERIENCE</h2>
-
-        <!-- TXT -->
-        <div class="space-y-6">
-
-        <h3 class="text-2xl font-semibold">R&D AI Engineer – TXT E-Tech | Milan, Italy</h3>
-        <p class="text-gray-500 italic mb-4">2024 – Present</p>
-
-        <ul class="text-lg text-gray-700 list-disc list-inside space-y-2">
-
-        <li><strong>ARTO – Robotic Cockpit Inspection System (ROS2):</strong>
-        Developed a multimodal ROS2 system for automated cockpit testing of aircraft and helicopters integrating perception, control understanding, and structured scene analysis.
-        </li>
-
-        <li><strong>Panel Localization & Identification:</strong>
-        YOLO-based detection and classification of avionics panels under occlusion, reflections, and variable illumination.
-        </li>
-
-        <li><strong>Component Detection & Keypoints:</strong>
-        Adapted HigherHRNet for knobs and switches detection enabling robotic interaction with cockpit controls.
-        </li>
-
-        <li><strong>Symbol Matcher:</strong>
-        Two-stage system combining YOLO region proposals + DINOv3 embeddings with FAISS retrieval and Proxy-Anchor fine-tuning.
-        </li>
-
-        <li><strong>OCR & Panel Understanding:</strong>
-        PaddleOCR + Florence-2 pipeline with structured post-processing for labels, values, and spatial reasoning in avionics displays.
-        </li>
-
-        <li><strong>Color Extraction System:</strong>
-        CNN regression in Lab space + dictionary-based similarity matching for robust text/background color identification.
-        </li>
-
-        <li><strong>Compass / Geometric Vision:</strong>
-        OCR-based orientation estimation using circle fitting and circular statistics for radar/compass alignment.
-        </li>
-
-        <li><strong>Aural / Audio Verification:</strong>
-        MFCC + DTW + cosine similarity system for audio consistency and matching in cockpit environments.
-        </li>
-
-        <li><strong>PINA – Satellite Solar Panel Inspection:</strong>
-        Patch-based autoencoders + classifiers for anomaly detection (95% recall, 75% precision) + DETR localization.
-        </li>
-
-        <li><strong>ESA Drone Inspection Project:</strong>
-        UAV-based bridge inspection system for structural anomaly detection (cracks, corrosion, humidity) with early-stage technical supervision.
-        </li>
-
-        <li><strong>Edge AI Optimization:</strong>
-        ONNX Runtime + CUDA + batching + parallel preprocessing to reduce inference latency to near real-time.
-        </li>
-
-        <li><strong>Leadership:</strong>
-        Supervised engineers/interns and collaborated with Politecnico di Milano on 3D vision and pose estimation research.
-        </li>
-
-        </ul>
-        </div>
-
-        <!-- POLIMI -->
-        <div class="mt-8">
-        <h3 class="text-2xl font-semibold">Student Researcher – Polytechnic University of Milan</h3>
-        <p class="text-gray-500 italic mb-2">2023 – 2024</p>
-        <ul class="text-lg text-gray-700 list-disc list-inside">
-        <li>Weakly supervised CNN/Transformer pipelines for illegal landfill detection using MIL and CAM-based methods on satellite imagery.</li>
-        </ul>
-        </div>
-
-        <!-- BLUE REPLY -->
-        <div class="mt-8">
-        <h3 class="text-2xl font-semibold">IT Consultant – Blue Reply</h3>
-        <p class="text-gray-500 italic mb-2">2019 – 2020</p>
-        <ul class="text-lg text-gray-700 list-disc list-inside">
-        <li>Backend microservices and document automation pipelines for insurance and banking systems.</li>
-        </ul>
-        </div>
-
-        <!-- ACCENTURE -->
-        <div class="mt-8">
-        <h3 class="text-2xl font-semibold">App Development Analyst – Accenture</h3>
-        <p class="text-gray-500 italic mb-2">2019</p>
-        <ul class="text-lg text-gray-700 list-disc list-inside">
-        <li>Java backend systems and enterprise web applications for insurance and banking clients.</li>
-        </ul>
-        </div>
-
-        </section>
-
-        <!-- EDUCATION -->
-        <section class="bg-white rounded-lg shadow-md p-6 md:p-10 resume-section">
-        <h2 class="text-3xl font-bold mb-6">EDUCATION</h2>
-
-        <div class="space-y-6">
-
-        <div>
-        <h3 class="text-2xl font-semibold">MSc in Computer Science – Polytechnic University of Milan</h3>
-        <p class="text-gray-500 italic">2020 – 2024 | GPA: 28.05/30</p>
-        <p class="text-gray-700">Thesis: Weakly Supervised Detection of Illegal Landfills (Perivallon Project)</p>
-        </div>
-
-        <div>
-        <h3 class="text-2xl font-semibold">BSc in Computer Engineering – University of Bari Aldo Moro</h3>
-        <p class="text-gray-500 italic">2014 – 2018 | GPA: 28.45/30</p>
-        <p class="text-gray-700">Thesis: Solar Radiation Prediction using Machine Learning</p>
-        </div>
-
-        </div>
-        </section>
-
-    </main>
-
-    <script src="assets/js/main.js"></script>
-
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simone Sorrenti | Experience</title>
+<meta name="description" content="I started in enterprise software, explored satellite imagery at Politecnico di Milano and now develop AI for aircraft cabins at KID-Systeme.">
+<link rel="icon" href="assets/img/favicon.ico"><link rel="stylesheet" href="assets/css/main.css">
+<script defer src="assets/js/main.js"></script><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-8YXBEPR4HT"></script><script>  window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());  gtag('config', 'G-8YXBEPR4HT');</script></head>
+<body class="Experience"><header><a href="index.html" class="brand" ><b>SS</b><span>Simone Sorrenti</span></a><nav><a href="projects.html" class="" >Work</a><a href="resume.html" class="active" >Experience</a><a href="research.html" class="" >Research</a><a href="expertise.html" class="" >Expertise</a><a href="about.html" class="" >About</a><a href="contact.html" class="" >Contact</a></nav><a href="assets/docs/SimoneSorrenti_EN_Resume.pdf" class="btn solid" download>CV<svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+      <polyline points="7 10 12 15 17 10" />
+      <line x1="12" x2="12" y1="15" y2="3" />
+    </svg></a></header>
+<main><div class="hero"><div><div class="label">01 / Experience</div><h1>From research<br>foundations to<br>applied AI engineering.</h1><p>I started in enterprise software, explored satellite imagery at Politecnico di Milano and now develop AI for aircraft cabins at KID-Systeme.</p><div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+      <circle cx="12" cy="10" r="3" />
+    </svg>Hamburg, Germany<em>|</em> Computer Vision <em>/</em> Robotics <em>/</em> Applied AI</div></div><div aria-hidden="true" class="art" style="aspect-ratio:558/360;background-image:url(assets/art/experience.png);background-size:201.0752688172043% 389.44444444444446%;background-position:94.68085106382979% 6.142034548944338%"></div></div><section><h2>02 / Career timeline</h2><div class="job"><div><b>Aug 2026 — Present</b><br>Buxtehude, Germany</div><div><h3>AI Engineer – Computer Vision & Data Pipelines — KID-Systeme GmbH (Airbus Group)</h3>I serve as the primary technical point of contact for AI at KID-Systeme. I define AI system requirements, advise on technical priorities and develop ground-based computer vision and data pipelines for aircraft cabin video.<a class="cabin-link" href="projects.html#cabin">Explore cabin vision →</a><details><summary>Project and engineering details</summary><ul><li><b>AI system requirements.</b> I translate aircraft cabin use cases into requirements for AI components, including what they need to detect and how to evaluate their performance.</li>
+<li><b>Technical guidance.</b> I advise teams on which AI applications to pursue, what data they need and which technical trade-offs to consider before committing to an approach.</li>
+<li><b>AI governance and privacy.</b> I review the EU AI Act, GDPR and related guidance to flag questions about data use and privacy for the teams designing cabin systems.</li>
+<li><b>Cabin video processing.</b> I develop and validate ground-based pipelines for processing aircraft cabin video.</li>
+<li><b>Passenger and crew detection.</b> I fine-tune RF-DETR to detect people in cabin images and develop classification models to distinguish passengers from cabin crew.</li>
+<li><b>Face segmentation and privacy.</b> I segment facial regions to mask faces in video while keeping the surrounding scene visible.</li>
+<li><b>Person segmentation.</b> I fine-tune RF-DETR on cabin imagery to generate a separate mask for each person.</li>
+<li><b>Human pose estimation.</b> I use RTMPose to estimate body keypoints and study how people move through the cabin.</li>
+<li><b>Line crossing and zone entry.</b> I combine pose estimates with geometric tests to distinguish crossing a virtual line from entering a polygonal area.</li>
+<li><b>Overhead bin status.</b> I built and annotated a dataset of overhead bins and fine-tuned RF-DETR to segment them and classify each bin as open or closed.</li>
+<li><b>Video action recognition · Early experiments.</b> In early experiments, I tested VideoMAE, Video Swin, MViT and X3D for action recognition and ActionFormer for temporal action localization.</li>
+<li><b>Model evaluation and integration.</b> I compare prototypes, test model performance and integrate AI components into ground processing software.</li></ul></details></div></div><div class="job"><div><b>Jun 2024 — Jul 2026</b><br>Milan, Italy</div><div><h3>R&D AI Engineer — TXT E-TECH</h3>I developed real-time perception systems for robotic cockpit testing, satellite solar cell inspection and UAV-based bridge inspection.<details><summary>Project and engineering details</summary><ul><li><b>ARTO â€“ Robotic Cockpit Inspection System (ROS2):</b> Developed a multimodal ROS2 system for automated cockpit testing of aircraft and helicopters integrating perception, control understanding, and structured scene analysis. </li> <li><b>Panel Localization & Identification:</b> YOLO-based detection and classification of avionics panels under occlusion, reflections, and variable illumination. </li> <li><b>Component Detection & Keypoints:</b> Adapted HigherHRNet for knobs and switches detection enabling robotic interaction with cockpit controls. </li> <li><b>Symbol Matcher:</b> Two-stage system combining YOLO region proposals + DINOv3 embeddings with FAISS retrieval and Proxy-Anchor fine-tuning. </li> <li><b>OCR & Panel Understanding:</b> PaddleOCR + Florence-2 pipeline with structured post-processing for labels, values, and spatial reasoning in avionics displays. </li> <li><b>Color Extraction System:</b> CNN regression in Lab space + dictionary-based similarity matching for robust text/background color identification. </li> <li><b>Compass / Geometric Vision:</b> OCR-based orientation estimation using circle fitting and circular statistics for radar/compass alignment. </li> <li><b>Aural / Audio Verification:</b> MFCC + DTW + cosine similarity system for audio consistency and matching in cockpit environments. </li> <li><b>PINA â€“ Satellite Solar Panel Inspection:</b> Patch-based autoencoders + classifiers for anomaly detection (95% recall, 75% precision) + DETR localization. </li> <li><b>ESA Drone Inspection Project:</b> UAV-based bridge inspection system for structural anomaly detection (cracks, corrosion, humidity) with early-stage technical supervision. </li> <li><b>Edge AI Optimization:</b> ONNX Runtime + CUDA + batching + parallel preprocessing to reduce inference latency to near real-time. </li> <li><b>Leadership:</b> Supervised engineers/interns and collaborated with Politecnico di Milano on 3D vision and pose estimation research. </li></ul></details></div></div><div class="job"><div><b>Feb 2023 — Apr 2024</b><br>Milan, Italy</div><div><h3>Student Researcher — Politecnico di Milano</h3>For the European PERIVALLON project, I trained CNNs and Vision Transformers to identify illegal landfills in satellite images. The classifier achieved a 90% F1 score.</div></div><div class="job"><div><b>Jun 2019 — Aug 2020</b><br>Milan, Italy</div><div><h3>IT Consultant — Blue Reply</h3>I built backend microservices and document automation pipelines for insurance and banking systems.</div></div><div class="job"><div><b>Jan 2019 — Jun 2019</b><br>Milan, Italy</div><div><h3>Application Development Analyst — Accenture</h3>I developed Java services and enterprise web applications for insurance and banking clients.</div></div></section><div class="grid education" style="--n:2"><section><h2>03 / Education</h2><article><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+      <path d="M22 10v6" />
+      <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+    </svg><h3>MSc in Computer Science</h3><p>Politecnico di Milano · 2020 – 2024</p></article><article><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+      <path d="M22 10v6" />
+      <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+    </svg><h3>BSc in Computer Engineering</h3><p>University of Bari Aldo Moro · 2014 – 2018</p></article></section><section><h2>04 / Selected strengths</h2><div class="grid " style="--n:2"><article><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+      <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+      <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
+    </svg><h3>Systems Thinking</h3></article><article><svg aria-hidden="true" viewBox="0 0 24 24">
+      <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+      <circle cx="9" cy="9" r="2" />
+      <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+    </svg><h3>Computer Vision</h3></article><article><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+      <path d="M9 13a4.5 4.5 0 0 0 3-4" />
+      <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5" />
+      <path d="M3.477 10.896a4 4 0 0 1 .585-.396" />
+      <path d="M6 18a4 4 0 0 1-1.967-.516" />
+      <path d="M12 13h4" />
+      <path d="M12 18h6a2 2 0 0 1 2 2v1" />
+      <path d="M12 8h8" />
+      <path d="M16 8V5a2 2 0 0 1 2-2" />
+      <circle cx="16" cy="13" r=".5" />
+      <circle cx="18" cy="3" r=".5" />
+      <circle cx="20" cy="21" r=".5" />
+      <circle cx="20" cy="8" r=".5" />
+    </svg><h3>Research Mindset</h3></article><article><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+      <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+      <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+      <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+    </svg><h3>Deployment Focus</h3></article></div></section></div><section><h2>05 / Professional development</h2><div class="grid " style="--n:3"><article><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+      <path d="M22 10v6" />
+      <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+    </svg><h3>DO-178C</h3><p>TXT E-TECH certification in software considerations for airborne systems and equipment certification.</p></article><article><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+      <path d="M9 13a4.5 4.5 0 0 0 3-4" />
+      <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5" />
+      <path d="M3.477 10.896a4 4 0 0 1 .585-.396" />
+      <path d="M6 18a4 4 0 0 1-1.967-.516" />
+      <path d="M12 13h4" />
+      <path d="M12 18h6a2 2 0 0 1 2 2v1" />
+      <path d="M12 8h8" />
+      <path d="M16 8V5a2 2 0 0 1 2-2" />
+      <circle cx="16" cy="13" r=".5" />
+      <circle cx="18" cy="3" r=".5" />
+      <circle cx="20" cy="21" r=".5" />
+      <circle cx="20" cy="8" r=".5" />
+    </svg><h3>Generative AI Intensive</h3><p>Five-day course by Google and Kaggle covering embeddings, agents, grounding and MLOps.</p></article><article><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M13 17V9" />
+      <path d="M18 17V5" />
+      <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+      <path d="M8 17v-3" />
+    </svg><h3>Foundations of Data Science</h3><p>Coursework in data analysis, privacy, ethics and project planning.</p></article></div></section></main>
+<aside><div><h3>View selected work.</h3><p>Explore projects that put research and engineering into practice, from computer vision to real-time AI systems.</p></div><div><a href="projects.html" class="btn solid" >View selected work<svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M5 12h14" />
+      <path d="m12 5 7 7-7 7" />
+    </svg></a><a href="assets/docs/SimoneSorrenti_EN_Resume.pdf" class="btn" download>Download CV<svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+      <polyline points="7 10 12 15 17 10" />
+      <line x1="12" x2="12" y1="15" y2="3" />
+    </svg></a></div></aside>
+<footer><a href="index.html" class="brand" ><b>SS</b><span>Simone Sorrenti</span></a><nav><a href="projects.html" class="" >Work</a><a href="resume.html" class="active" >Experience</a><a href="research.html" class="" >Research</a><a href="expertise.html" class="" >Expertise</a><a href="about.html" class="" >About</a><a href="contact.html" class="" >Contact</a></nav><div><a href="https://www.linkedin.com/in/simone-sorrenti/" class="" ><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+      <rect width="4" height="12" x="2" y="9" />
+      <circle cx="4" cy="4" r="2" />
+    </svg><span>LinkedIn</span></a><a href="https://github.com/simonesorrenti" class="" ><svg aria-hidden="true" viewBox="0 0 24 24">
+      <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+      <path d="M9 18c-4.51 2-5-2-7-2" />
+    </svg><span>GitHub</span></a></div></footer></body></html>
